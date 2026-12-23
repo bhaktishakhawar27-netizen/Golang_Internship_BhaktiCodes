@@ -42,7 +42,8 @@ func main() {
 	for i = 0; i < 2; i++ {
 		fmt.Println(" ")
 		for j = 0; j < 2; j++ {
-			fmt.Println(c[i][j], "  ")
+			fmt.Print(c[i][j], "  ")
 		}
+		fmt.Println(" ")
 	}
 }
