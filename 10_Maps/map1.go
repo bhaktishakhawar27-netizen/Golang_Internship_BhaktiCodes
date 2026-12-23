@@ -59,5 +59,6 @@ func main() {
 		fmt.Println("Keys", key)
 		sum1 += key
 	}
-	fmt.Println(sum)
+	fmt.Println(sum1)
+
 }
